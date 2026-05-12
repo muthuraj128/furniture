@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Swastik & Company | Premium Architectural Solutions</title>
+    <meta name="description" content="Swastik & Company deals with architectural hardware, plywood, laminates, door fittings, kitchen accessories, and interior hardware solutions." />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#F8F5F0',
+                        surface: '#FFFFFF',
+                        primary: '#1F1F1F',
+                        'aura-gold': '#B68D40',
+                        'aura-gold-hover': '#9F7A33',
+                        'on-surface-variant': '#6B5B4D',
+                        'outline-variant': '#E8DCCB'
+                    },
+                    fontFamily: {
+                        'body': ['Inter', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif'],
+                        'display': ['Cormorant Garamond', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-primary font-body overflow-x-hidden site-shell">
+
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md border-b border-outline-variant shadow-sm top-nav" aria-label="Primary">
+    <div class="flex justify-between items-center max-w-[1280px] mx-auto px-6 md:px-16 py-5 w-full">
+        <a href="index.html" class="brand-link font-heading text-2xl font-bold tracking-tighter text-primary flex items-center gap-2">
+            <img src="Swastik-logo.png" alt="Swastik & Company logo" class="brand-logo w-8 h-8"/>
+            <span>Swastik & Company</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 nav-links" aria-label="Desktop navigation">
+            <a class="text-sm font-semibold uppercase tracking-widest text-aura-gold transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="about.html">About us</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="products.html">Our Products</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <a class="hidden md:inline-block bg-aura-gold hover:bg-aura-gold-hover text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-widest transition-colors shadow-lg" href="contact.html">Enquiry</a>
+            <button class="md:hidden p-2 rounded-md border border-outline-variant text-primary mobile-menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<header class="pt-32 md:pt-40 pb-16 relative">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-16 md:flex md:items-center md:gap-12 reveal-up">
+        <div class="md:w-[48%] mb-10 md:mb-0">
+            <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">All Your Hardware Needs in One Place</p>
+            <h1 class="font-display text-4xl md:text-6xl text-primary mb-6 leading-tight">Empowering your work with trusted tools & hardware.</h1>
+            <p class="text-on-surface-variant mb-8 text-lg">Your trusted partner in Erode for architectural hardware, plywood, laminates, and complete interior solutions.</p>
+            <div class="flex flex-wrap gap-4 mb-10">
+                <a href="contact.html" class="bg-aura-gold hover:bg-aura-gold-hover text-white px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg transition-all hover:-translate-y-1">Enquire Now</a>
+                <a href="products.html" class="border border-outline-variant bg-surface hover:bg-background px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest transition-all">Explore All</a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4" data-stagger="true">
+                <div class="bg-surface/90 border border-outline-variant rounded-2xl p-5 text-center shadow-sm">
+                    <p class="font-heading text-2xl font-bold text-primary mb-1"><span class="counter-value" data-target="250" data-suffix="+">0</span></p>
+                    <p class="text-xs text-on-surface-variant font-semibold uppercase">Happy Clients</p>
+                </div>
+                <div class="bg-surface/90 border border-outline-variant rounded-2xl p-5 text-center shadow-sm">
+                    <p class="font-heading text-2xl font-bold text-primary mb-1"><span class="counter-value" data-target="30" data-suffix="+">0</span></p>
+                    <p class="text-xs text-on-surface-variant font-semibold uppercase">Years Service</p>
+                </div>
+                <div class="bg-surface/90 border border-outline-variant rounded-2xl p-5 text-center shadow-sm">
+                    <p class="font-heading text-2xl font-bold text-primary mb-1"><span class="counter-value" data-target="5000" data-suffix="+">0</span></p>
+                    <p class="text-xs text-on-surface-variant font-semibold uppercase">Products</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full md:w-[52%] relative h-[50vh] md:h-[600px] rounded-3xl overflow-hidden shadow-2xl reveal-left">
+            <img alt="Luxurious showroom" class="w-full h-full object-cover transition-transform duration-1000 hover:scale-105" src="assets/home/hero.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 bg-surface/95 backdrop-blur-sm p-6 rounded-2xl border border-white/20 shadow-xl reveal-up" style="transition-delay: 300ms;">
+                <p class="text-xs font-bold text-aura-gold uppercase mb-2">Showroom Spotlight</p>
+                <p class="font-heading text-lg font-bold text-primary mb-1">Erode Signature Studio</p>
+                <p class="text-sm text-on-surface-variant">Complete smart hardware suite with premium profiles.</p>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="py-24 bg-surface section-about">
+    <div class="max-w-[1280px] mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="rounded-3xl overflow-hidden shadow-xl reveal-right">
+                <img alt="Hardware display" class="w-full h-[500px] object-cover transition-transform duration-700 hover:scale-105" src="assets/home/About%20us.webp"/>
+            </div>
+            <div class="reveal-up">
+                <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">About Us</p>
+                <h2 class="font-display text-4xl text-primary mb-6 leading-tight">Powering Today's Work,<br/>Building Tomorrow's Future</h2>
+                <p class="text-on-surface-variant mb-10">We are dedicated to providing the highest quality building materials and hardware. From initial consultation to final installation guidance, we ensure your project stands the test of time.</p>
+                <div class="space-y-6">
+                    <div class="flex gap-5 items-start p-6 bg-background rounded-2xl border border-outline-variant transition-transform hover:-translate-y-1 shadow-sm">
+                        <div class="w-12 h-12 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-aura-gold shrink-0 shadow-sm">
+                            <span class="material-symbols-outlined">star</span>
+                        </div>
+                        <div>
+                            <p class="font-heading font-bold text-primary mb-1">Our Vision</p>
+                            <p class="text-sm text-on-surface-variant">To become the most trusted hardware and plywood supplier in Tamil Nadu.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start p-6 bg-background rounded-2xl border border-outline-variant transition-transform hover:-translate-y-1 shadow-sm">
+                        <div class="w-12 h-12 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-aura-gold shrink-0 shadow-sm">
+                            <span class="material-symbols-outlined">workspace_premium</span>
+                        </div>
+                        <div>
+                            <p class="font-heading font-bold text-primary mb-1">Our Mission</p>
+                            <p class="text-sm text-on-surface-variant">To provide high-quality products and long-term value to customers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 max-w-[1280px] mx-auto px-6 section-products">
+    <div class="text-center mb-16 reveal-up">
+        <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">Collections</p>
+        <h2 class="font-display text-4xl text-primary">Signature Product Categories</h2>
+    </div>
+    <div class="flex flex-col md:flex-row gap-4 h-[800px] md:h-[500px] w-full reveal-up" id="signature-accordion">
+        <a href="products.html" class="group relative flex-1 md:hover:flex-[3] transition-all duration-700 ease-in-out overflow-hidden rounded-3xl border border-outline-variant shadow-md cursor-pointer">
+            <img alt="Door Hardware" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/products/2.Door%20Handles.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent md:bg-gradient-to-t md:from-primary/90 md:via-primary/20 p-6 flex flex-col justify-end">
+                <span class="material-symbols-outlined text-white mb-3 text-3xl">meeting_room</span>
+                <h3 class="text-white font-heading text-xl md:text-2xl font-bold mb-2 whitespace-nowrap overflow-hidden text-ellipsis">Door Hardware</h3>
+                <div class="grid grid-rows-[0fr] md:group-hover:grid-rows-[1fr] transition-all duration-700">
+                     <p class="text-white/80 text-sm overflow-hidden opacity-0 md:group-hover:opacity-100 transition-opacity duration-700 delay-100">Locks, handles, hinges, and bolts in premium finishes.</p>
+                </div>
+            </div>
+        </a>
+        
+        <a href="products.html" class="group relative flex-1 md:hover:flex-[3] transition-all duration-700 ease-in-out overflow-hidden rounded-3xl border border-outline-variant shadow-md cursor-pointer">
+            <img alt="Plywood & Boards" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/products/5.Plywood.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent md:bg-gradient-to-t md:from-primary/90 md:via-primary/20 p-6 flex flex-col justify-end">
+                <span class="material-symbols-outlined text-white mb-3 text-3xl">grid_view</span>
+                <h3 class="text-white font-heading text-xl md:text-2xl font-bold mb-2 whitespace-nowrap overflow-hidden text-ellipsis">Plywood</h3>
+                <div class="grid grid-rows-[0fr] md:group-hover:grid-rows-[1fr] transition-all duration-700">
+                     <p class="text-white/80 text-sm overflow-hidden opacity-0 md:group-hover:opacity-100 transition-opacity duration-700 delay-100">Premium plywood, laminates, and MDF boards.</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="products.html" class="group relative flex-1 md:hover:flex-[3] transition-all duration-700 ease-in-out overflow-hidden rounded-3xl border border-outline-variant shadow-md cursor-pointer">
+            <img alt="Kitchen Fittings" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/products/10.Drawer%20Systems.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent md:bg-gradient-to-t md:from-primary/90 md:via-primary/20 p-6 flex flex-col justify-end">
+                <span class="material-symbols-outlined text-white mb-3 text-3xl">countertops</span>
+                <h3 class="text-white font-heading text-xl md:text-2xl font-bold mb-2 whitespace-nowrap overflow-hidden text-ellipsis">Kitchen</h3>
+                <div class="grid grid-rows-[0fr] md:group-hover:grid-rows-[1fr] transition-all duration-700">
+                     <p class="text-white/80 text-sm overflow-hidden opacity-0 md:group-hover:opacity-100 transition-opacity duration-700 delay-100">Chimneys, drawer systems, and accessories.</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="products.html" class="group relative flex-1 md:hover:flex-[3] transition-all duration-700 ease-in-out overflow-hidden rounded-3xl border border-outline-variant shadow-md cursor-pointer">
+            <img alt="Bathroom Accessories" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/products/13.Bathroom%20Accessories.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent md:bg-gradient-to-t md:from-primary/90 md:via-primary/20 p-6 flex flex-col justify-end">
+                <span class="material-symbols-outlined text-white mb-3 text-3xl">bathroom</span>
+                <h3 class="text-white font-heading text-xl md:text-2xl font-bold mb-2 whitespace-nowrap overflow-hidden text-ellipsis">Bath & Glass</h3>
+                <div class="grid grid-rows-[0fr] md:group-hover:grid-rows-[1fr] transition-all duration-700">
+                     <p class="text-white/80 text-sm overflow-hidden opacity-0 md:group-hover:opacity-100 transition-opacity duration-700 delay-100">Faucets, sanitary fittings, and glass hardware.</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="products.html" class="group relative flex-1 md:hover:flex-[3] transition-all duration-700 ease-in-out overflow-hidden rounded-3xl border border-outline-variant shadow-md cursor-pointer">
+            <img alt="Sliding Systems" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/products/21.Sliding%20Door%20Systems.webp"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent md:bg-gradient-to-t md:from-primary/90 md:via-primary/20 p-6 flex flex-col justify-end">
+                <span class="material-symbols-outlined text-white mb-3 text-3xl">window</span>
+                <h3 class="text-white font-heading text-xl md:text-2xl font-bold mb-2 whitespace-nowrap overflow-hidden text-ellipsis">Sliding</h3>
+                <div class="grid grid-rows-[0fr] md:group-hover:grid-rows-[1fr] transition-all duration-700">
+                     <p class="text-white/80 text-sm overflow-hidden opacity-0 md:group-hover:opacity-100 transition-opacity duration-700 delay-100">Sliding doors, window systems, and tracks.</p>
+                </div>
+            </div>
+        </a>
+    </div>
+    <div class="text-center mt-12 reveal-up">
+        <a href="products.html" class="inline-block bg-surface border border-outline-variant hover:bg-background text-primary px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-sm transition-all">View All Products</a>
+    </div>
+</section>
+
+<section class="bg-surface py-24 section-commitment">
+    <div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="relative reveal-left">
+            <div class="rounded-3xl overflow-hidden shadow-xl border border-outline-variant">
+                <img alt="Building" class="w-full h-[500px] object-cover" src="why choose us.webp"/>
+            </div>
+            <div class="absolute -bottom-8 left-8 right-8 bg-surface/95 backdrop-blur-md p-6 rounded-2xl border border-outline-variant shadow-xl">
+                <p class="text-[10px] font-bold tracking-widest text-aura-gold mb-2">WHY CHOOSE US</p>
+                <p class="font-heading font-bold text-lg text-primary">Trusted Hardware Partner</p>
+                <p class="text-on-surface-variant text-sm mt-1">Reliable supply, branded quality.</p>
+            </div>
+        </div>
+        <div class="reveal-up">
+            <h2 class="font-display text-4xl text-primary mb-6">Quality You Can Trust</h2>
+            <p class="text-on-surface-variant mb-10 text-lg">We supply high-quality and branded materials that ensure durability, safety, and long-lasting performance for all your interior needs.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-background p-6 rounded-2xl border border-outline-variant shadow-sm flex items-start gap-4 transition-transform hover:-translate-y-1">
+                    <span class="material-symbols-outlined text-aura-gold text-2xl">verified</span>
+                    <div>
+                        <p class="font-heading font-bold mb-1">30+ Years Experience</p>
+                        <p class="text-sm text-on-surface-variant">Trusted local reputation.</p>
+                    </div>
+                </div>
+                <div class="bg-background p-6 rounded-2xl border border-outline-variant shadow-sm flex items-start gap-4 transition-transform hover:-translate-y-1">
+                    <span class="material-symbols-outlined text-aura-gold text-2xl">payments</span>
+                    <div>
+                        <p class="font-heading font-bold mb-1">Wholesale Pricing</p>
+                        <p class="text-sm text-on-surface-variant">Competitive rates.</p>
+                    </div>
+                </div>
+                <div class="bg-background p-6 rounded-2xl border border-outline-variant shadow-sm flex items-start gap-4 transition-transform hover:-translate-y-1">
+                    <span class="material-symbols-outlined text-aura-gold text-2xl">inventory</span>
+                    <div>
+                        <p class="font-heading font-bold mb-1">5000+ Products</p>
+                        <p class="text-sm text-on-surface-variant">Ready stock availability.</p>
+                    </div>
+                </div>
+                <div class="bg-background p-6 rounded-2xl border border-outline-variant shadow-sm flex items-start gap-4 transition-transform hover:-translate-y-1">
+                    <span class="material-symbols-outlined text-aura-gold text-2xl">star</span>
+                    <div>
+                        <p class="font-heading font-bold mb-1">4.9 ★ Rating</p>
+                        <p class="text-sm text-on-surface-variant">Highly rated in Erode.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-background reveal-up">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center bg-surface border border-outline-variant rounded-3xl p-8 md:p-12 shadow-sm">
+            <div>
+                <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">Send an Enquiry</p>
+                <h2 class="font-display text-4xl text-primary mb-4">Talk to our product experts</h2>
+                <p class="text-on-surface-variant text-lg mb-6">Share your project details and get the right materials, pricing, and availability.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="contact.html" class="bg-aura-gold hover:bg-aura-gold-hover text-white px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg transition-all hover:-translate-y-1">Send Enquiry</a>
+                    <a href="tel:+91XXXXXXXXXX" class="border border-outline-variant bg-background hover:bg-surface px-8 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest transition-all">Call Us</a>
+                </div>
+            </div>
+            <div class="bg-background border border-outline-variant rounded-2xl p-6 md:p-8">
+                <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">Quick Details</p>
+                <div class="space-y-4 text-sm text-on-surface-variant">
+                    <p class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-aura-gold text-[20px]">location_on</span>
+                        <span>102, Nehru Street, Erode Fort, Erode, Tamil Nadu - 638001</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-aura-gold text-[20px]">phone</span>
+                        <span>+91 XXXXXXXXXX</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-aura-gold text-[20px]">mail</span>
+                        <span>swastikandco@gmail.com</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 border-y border-outline-variant bg-surface reveal-up">
+    <div class="max-w-[1280px] mx-auto px-6 text-center">
+        <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">Partnered With The Best</p>
+        <h2 class="font-display text-4xl text-primary mb-12">Our Trusted Brands</h2>
+        <div class="brands-marquee" data-brand-marquee>
+            <div class="brand-row mb-6" data-direction="right"><div class="brand-track"></div></div>
+            <div class="brand-row mb-6" data-direction="left"><div class="brand-track"></div></div>
+            <div class="brand-row" data-direction="right"><div class="brand-track"></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-background reveal-up section-testimonials">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-16 overflow-hidden">
+        <div class="text-center mb-14">
+            <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-4">Testimonials</p>
+            <h2 class="font-display text-4xl text-primary">What Our Customers Say</h2>
+        </div>
+        <div class="testimonial-wrapper relative">
+            <div class="testimonial-track-container">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="flex justify-center text-aura-gold mb-6 text-xl tracking-widest">
+                            ★★★★★
+                        </div>
+                        <p class="text-center text-on-surface-variant mb-8 text-sm md:text-base leading-relaxed">
+                            No need to visit multiple shops. I got everything for my kitchen and wardrobe fittings here. Pricing is also very reasonable compared to other stores.
+                        </p>
+                        <p class="text-center font-heading font-bold text-primary">Priya S</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="flex justify-center text-aura-gold mb-6 text-xl tracking-widest">
+                            ★★★★★
+                        </div>
+                        <p class="text-center text-on-surface-variant mb-8 text-sm md:text-base leading-relaxed">
+                            I purchased door fittings and plywood from Swastik &amp; Company. The quality is really good and the staff guided me properly. Highly recommended for all hardware needs.
+                        </p>
+                        <p class="text-center font-heading font-bold text-primary">Ramesh Kumar</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="flex justify-center text-aura-gold mb-6 text-xl tracking-widest">
+                            ★★★★★
+                        </div>
+                        <p class="text-center text-on-surface-variant mb-8 text-sm md:text-base leading-relaxed">
+                            As a contractor, I regularly buy materials from here. They provide consistent quality and fast service. Very reliable store in Erode.
+                        </p>
+                        <p class="text-center font-heading font-bold text-primary">Arun Builders</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="flex justify-center text-aura-gold mb-6 text-xl tracking-widest">
+                            ★★★★★
+                        </div>
+                        <p class="text-center text-on-surface-variant mb-8 text-sm md:text-base leading-relaxed">
+                            Best collection of architectural hardware I have seen in the city. The staff is very knowledgeable and patient with all queries.
+                        </p>
+                        <p class="text-center font-heading font-bold text-primary">Suresh</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="flex justify-center text-aura-gold mb-6 text-xl tracking-widest">
+                            ★★★★★
+                        </div>
+                        <p class="text-center text-on-surface-variant mb-8 text-sm md:text-base leading-relaxed">
+                            Found exactly what I needed for my home renovation. The quality is outstanding and prices are unbeatable compared to others.
+                        </p>
+                        <p class="text-center font-heading font-bold text-primary">Anitha R</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-dots flex justify-center gap-3 mt-10">
+                <!-- Dots injected by JS -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-primary text-outline-variant site-footer pt-16">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-16 pb-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="col-span-1 md:col-span-2">
+            <div class="font-heading text-2xl text-white mb-6 font-bold flex items-center gap-3">
+                <img src="Swastik-logo.png" alt="Swastik & Company logo" class="w-8 h-8 bg-white/10 rounded p-1"/>
+                <span>Swastik & Company</span>
+            </div>
+            <p class="text-outline-variant max-w-sm leading-relaxed mb-6">Premium architectural hardware, plywood, and interior fittings for modern spaces. Delivering quality and trust since 1991 in Erode.</p>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-aura-gold text-white transition-all"><span class="material-symbols-outlined text-sm">share</span></a>
+                <a href="#" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-aura-gold text-white transition-all"><span class="material-symbols-outlined text-sm">camera</span></a>
+            </div>
+        </div>
+        <div>
+            <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-6">Quick Links</h4>
+            <div class="space-y-3">
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="index.html">Home</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="about.html">About Us</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="products.html">Our Products</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="contact.html">Contact Us</a>
+            </div>
+        </div>
+        <div>
+            <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-6">Contact</h4>
+            <div class="space-y-3">
+                <p class="text-sm flex items-start gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">location_on</span>
+                    <span>102, Nehru Street, Erode Fort, Erode, Tamil Nadu - 638001</span>
+                </p>
+                <p class="text-sm flex items-center gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">phone</span>
+                    <span>+91 XXXXXXXXXX</span>
+                </p>
+                <p class="text-sm flex items-center gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">mail</span>
+                    <span>swastikandco@gmail.com</span>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-white/10">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-16 py-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs tracking-widest uppercase opacity-70">© 2024 SWASTIK & COMPANY. ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+</footer>
+
+<a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20your%20products" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-8 h-8">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

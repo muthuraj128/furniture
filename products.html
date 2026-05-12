@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Our Products — Swastik & Company</title>
+    <meta name="description" content="Explore our wide range of architectural hardware, plywood, laminates, door fittings, and interior hardware solutions." />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#F8F5F0',
+                        surface: '#FFFFFF',
+                        primary: '#1F1F1F',
+                        'aura-gold': '#B68D40',
+                        'aura-gold-hover': '#9F7A33',
+                        'on-surface-variant': '#6B5B4D',
+                        'outline-variant': '#E8DCCB'
+                    },
+                    fontFamily: {
+                        'body': ['Inter', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif'],
+                        'display': ['Cormorant Garamond', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-primary font-body overflow-x-hidden site-shell">
+
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md border-b border-outline-variant shadow-sm top-nav" aria-label="Primary">
+    <div class="flex justify-between items-center max-w-[1280px] mx-auto px-6 md:px-16 py-5 w-full">
+        <a href="index.html" class="brand-link font-heading text-2xl font-bold tracking-tighter text-primary flex items-center gap-2">
+            <img src="Swastik-logo.png" alt="Swastik & Company logo" class="brand-logo w-8 h-8"/>
+            <span>Swastik & Company</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 nav-links" aria-label="Desktop navigation">
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="index.html">Home</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="about.html">About us</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-aura-gold transition-colors" href="products.html">Our Products</a>
+            <a class="text-sm font-semibold uppercase tracking-widest text-primary hover:text-aura-gold transition-colors" href="contact.html">Contact</a>
+        </nav>
+        <div class="flex items-center gap-4">
+            <a class="hidden md:inline-block bg-aura-gold hover:bg-aura-gold-hover text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-widest transition-colors shadow-lg" href="contact.html">Enquiry</a>
+            <button class="md:hidden p-2 rounded-md border border-outline-variant text-primary mobile-menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-32 pb-20">
+    <!-- Hero Section -->
+    <section class="max-w-[1280px] mx-auto px-6 mb-16 text-center reveal-up">
+        <p class="text-aura-gold text-sm font-bold uppercase tracking-widest mb-4">Explore Our Collections</p>
+        <h1 class="font-display text-4xl md:text-6xl text-primary mb-6">Premium Hardware Solutions</h1>
+        <p class="text-on-surface-variant max-w-2xl mx-auto mb-10 text-lg">Discover our extensive range of high-quality architectural hardware, perfectly crafted for modern homes and commercial spaces.</p>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Categories</span>
+            <a href="#door-hardware" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Door Hardware</a>
+            <a href="#plywood-boards" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Plywood & Boards</a>
+            <a href="#kitchen-fittings" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Kitchen Fittings</a>
+            <a href="#bathroom-glass" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Bathroom & Glass Fittings</a>
+            <a href="#tools-industrial" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Tools & Industrial Hardware</a>
+            <a href="#sliding-aluminium" class="px-4 py-2 rounded-full border border-outline-variant bg-surface text-sm font-semibold text-primary hover:bg-background transition-colors">Sliding & Aluminium Systems</a>
+        </div>
+    </section>
+
+    <!-- Products by Category -->
+    <section class="max-w-[1280px] mx-auto px-6 space-y-16">
+        <div id="door-hardware" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Door Hardware</h2>
+                    <p class="text-on-surface-variant mt-2">Locks, door handles, hinges, and tower bolts in premium finishes.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/1.%20lock.webp" alt="Locks" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Locks</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Digital, mechanical, and premium locking solutions.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Locks" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/2.Door%20Handles.webp" alt="Door Handles" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Door Handles</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Designer lever, pull, and knob handle collections.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Door%20Handles" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/3.Hinges.webp" alt="Hinges" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Hinges</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Concealed, butt, and heavy-duty hinge options.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Hinges" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/4.Tower%20bolt.webp" alt="Tower Bolt" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Tower Bolt</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Smooth-action tower bolts in premium finishes.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Tower%20Bolt" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="plywood-boards" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Plywood & Boards</h2>
+                    <p class="text-on-surface-variant mt-2">Plywood, laminates, flush doors, and MDF boards for interiors.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/5.Plywood.webp" alt="Plywood" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Plywood</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Commercial and BWP plywood for every interior use.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Plywood" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/6.Laminates.webp" alt="Laminates" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Laminates</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Textures, matte, gloss, and designer laminate sheets.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Laminates" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/7.Flush%20Doors.webp" alt="Flush Doors" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Flush Doors</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Solid core flush doors with lasting strength.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Flush%20Doors" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/8.MDF%20Boards.webp" alt="MDF Boards" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">MDF Boards</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Smooth-finish MDF boards for furniture and panels.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20MDF%20Boards" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="kitchen-fittings" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Kitchen Fittings</h2>
+                    <p class="text-on-surface-variant mt-2">Chimneys, drawer systems, channels, and cabinet accessories.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/9.Chimney.webp" alt="Chimney" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Chimney</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Wall and island chimneys for smoke-free cooking.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Chimney" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/10.Drawer%20Systems.webp" alt="Drawer Systems" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Drawer Systems</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Soft-close and tandem drawer systems for kitchens.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Drawer%20Systems" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/11.%20drawer%20channels.webp" alt="Drawer Channels" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Drawer Channels</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Telescopic and soft-close drawer channels.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Drawer%20Channels" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/12.Cabinet%20Accessories.webp" alt="Cabinet Accessories" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Cabinet Accessories</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Baskets, trays, and organizer accessories.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Cabinet%20Accessories" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="bathroom-glass" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Bathroom & Glass Fittings</h2>
+                    <p class="text-on-surface-variant mt-2">Accessories, faucets, sanitary fittings, and glass hardware.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/13.Bathroom%20Accessories.webp" alt="Bathroom Accessories" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Bathroom Accessories</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Towel rods, soap dishes, mirrors, and more.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Bathroom%20Accessories" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/14.Faucets%20%26%20Showers.webp" alt="Faucets and Showers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Faucets & Showers</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Premium faucets, mixers, and shower fittings.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Faucets%20and%20Showers" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/15.Sanitary%20Fittings.webp" alt="Sanitary Fittings" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Sanitary Fittings</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Closets, basins, and sanitary fittings.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Sanitary%20Fittings" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/16.Glass%20Fittings.webp" alt="Glass Fittings" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Glass Fittings</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Patch fittings, handles, and glass hinges.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Glass%20Fittings" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tools-industrial" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Tools & Industrial Hardware</h2>
+                    <p class="text-on-surface-variant mt-2">Power tools, hand tools, fasteners, and cutting tools.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/17.Power%20Tools.webp" alt="Power Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Power Tools</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Drills, grinders, and professional power tools.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Power%20Tools" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/18.hand%20tool.webp" alt="Hand Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Hand Tools</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Hammers, pliers, spanners, and measuring tools.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Hand%20Tools" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/19.Fasteners.webp" alt="Fasteners" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Fasteners</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Screws, nails, anchors, and fastening accessories.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Fasteners" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/20.Cutting%20%26%20Drilling%20Tools.webp" alt="Cutting and Drilling Tools" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Cutting & Drilling Tools</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Blades, bits, and drilling accessories.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Cutting%20and%20Drilling%20Tools" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="sliding-aluminium" class="bg-surface border border-outline-variant rounded-3xl p-8 md:p-10 shadow-sm reveal-up">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-8">
+                <div>
+                    <p class="text-xs font-bold uppercase tracking-widest text-aura-gold mb-2">Category</p>
+                    <h2 class="font-display text-3xl text-primary">Sliding & Aluminium Systems</h2>
+                    <p class="text-on-surface-variant mt-2">Sliding door systems, window systems, tracks, and rollers.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-stagger="true">
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/21.Sliding%20Door%20Systems.webp" alt="Sliding Door Systems" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Sliding Door Systems</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Soft-close sliding door fittings and kits.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Sliding%20Door%20Systems" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/22.Window%20Systems.webp" alt="Window Systems" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Window Systems</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Aluminium window systems and hardware.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Window%20Systems" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/23.Tracks.webp" alt="Tracks" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Tracks</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Precision tracks for sliding doors and windows.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Tracks" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+                <div class="product-card group bg-white border border-outline-variant rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="assets/products/24.%20aluminium-roller.webp" alt="Rollers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-heading text-lg font-bold text-primary mb-2">Rollers</h3>
+                        <p class="text-on-surface-variant text-sm mb-5 line-clamp-2">Heavy-duty rollers for smooth sliding action.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20Rollers" target="_blank" class="block w-full text-center bg-background hover:bg-aura-gold hover:text-white text-primary border border-outline-variant py-2.5 rounded-lg text-sm font-bold transition-colors">Enquire on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-primary text-outline-variant site-footer mt-16 pt-16">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-16 pb-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="col-span-1 md:col-span-2">
+            <div class="font-heading text-2xl text-white mb-6 font-bold flex items-center gap-3">
+                <img src="Swastik-logo.png" alt="Swastik & Company logo" class="w-8 h-8 bg-white/10 rounded p-1"/>
+                <span>Swastik & Company</span>
+            </div>
+            <p class="text-outline-variant max-w-sm leading-relaxed mb-6">Premium architectural hardware, plywood, and interior fittings for modern spaces. Delivering quality and trust since 1991 in Erode.</p>
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-aura-gold text-white transition-all"><span class="material-symbols-outlined text-sm">share</span></a>
+                <a href="#" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-aura-gold text-white transition-all"><span class="material-symbols-outlined text-sm">camera</span></a>
+            </div>
+        </div>
+        <div>
+            <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-6">Quick Links</h4>
+            <div class="space-y-3">
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="index.html">Home</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="about.html">About Us</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="products.html">Our Products</a>
+                <a class="block hover:text-aura-gold transition-colors text-sm" href="contact.html">Contact Us</a>
+            </div>
+        </div>
+        <div>
+            <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-6">Contact</h4>
+            <div class="space-y-3">
+                <p class="text-sm flex items-start gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">location_on</span>
+                    <span>102, Nehru Street, Erode Fort, Erode, Tamil Nadu - 638001</span>
+                </p>
+                <p class="text-sm flex items-center gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">phone</span>
+                    <span>+91 XXXXXXXXXX</span>
+                </p>
+                <p class="text-sm flex items-center gap-2">
+                    <span class="material-symbols-outlined text-aura-gold text-[18px]">mail</span>
+                    <span>swastikandco@gmail.com</span>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-white/10">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-16 py-6 text-center md:text-left flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs tracking-widest uppercase opacity-70">© 2024 SWASTIK & COMPANY. ALL RIGHTS RESERVED.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Swastik%20and%20Company,%20I%20want%20to%20enquire%20about%20your%20products" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-8 h-8">
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
